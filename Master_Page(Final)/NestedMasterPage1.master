@@ -1,0 +1,48 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterPage_1.Master" AutoEventWireup="true" CodeBehind="NestedMasterPage1.master.cs" Inherits="Master_Page.NestedMasterPage1" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+    <style type="text/css">
+    .auto-style2 {
+        width: 201px;
+    }
+</style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+    <table class="auto-style1">
+    <tr>
+        <td class="auto-style2">
+            <asp:LinkButton ID="LinkButton1" runat="server">Home</asp:LinkButton>
+        </td>
+        <td>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+            </asp:ContentPlaceHolder>
+        </td>
+    </tr>
+    <tr>
+        <td class="auto-style2">
+            <asp:LinkButton ID="LinkButton2" runat="server">About</asp:LinkButton>
+        </td>
+        <td>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+            </asp:ContentPlaceHolder>
+        </td>
+    </tr>
+    <tr>
+        <td class="auto-style2">
+            <asp:LinkButton ID="LinkButton3" runat="server">Contact</asp:LinkButton>
+        </td>
+        <td>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder4" runat="server">
+            </asp:ContentPlaceHolder>
+        </td>
+    </tr>
+    <tr>
+        <td class="auto-style2">
+            <asp:LinkButton ID="LinkButton4" runat="server">Services</asp:LinkButton>
+        </td>
+        <td>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder5" runat="server">
+            </asp:ContentPlaceHolder>
+        </td>
+    </tr>
+</table>
+</asp:Content>

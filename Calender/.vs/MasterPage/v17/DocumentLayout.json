@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Neeraj\\MasterPage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D2423EB-45CC-47EB-8EEB-63751B0C5FF4}|MasterPage.csproj|d:\\neeraj\\masterpage\\calendar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D2423EB-45CC-47EB-8EEB-63751B0C5FF4}|MasterPage.csproj|solutionrelative:calendar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D2423EB-45CC-47EB-8EEB-63751B0C5FF4}|MasterPage.csproj|d:\\neeraj\\masterpage\\calendar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5D2423EB-45CC-47EB-8EEB-63751B0C5FF4}|MasterPage.csproj|solutionrelative:calendar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "calendar.aspx.cs",
+              "DocumentMoniker": "D:\\Neeraj\\MasterPage\\calendar.aspx.cs",
+              "RelativeDocumentMoniker": "calendar.aspx.cs",
+              "ToolTip": "D:\\Neeraj\\MasterPage\\calendar.aspx.cs",
+              "RelativeToolTip": "calendar.aspx.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwCwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T04:55:52.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "calendar.aspx",
+              "DocumentMoniker": "D:\\Neeraj\\MasterPage\\calendar.aspx",
+              "RelativeDocumentMoniker": "calendar.aspx",
+              "ToolTip": "D:\\Neeraj\\MasterPage\\calendar.aspx",
+              "RelativeToolTip": "calendar.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-27T04:50:21.229Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

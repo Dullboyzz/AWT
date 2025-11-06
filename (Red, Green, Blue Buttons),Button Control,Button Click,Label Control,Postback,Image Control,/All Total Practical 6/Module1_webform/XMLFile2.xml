@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+	<Ad>
+		<ImageUrl>~/IMG/1.jpg</ImageUrl>
+		<NavigateUrl>https://chatgpt.com/</NavigateUrl>
+		<Impressions>1</Impressions>
+	</Ad>
+	<Ad>
+		<ImageUrl>~/IMG/2.jpg</ImageUrl>
+		<NavigateUrl>https://www.youtube.com/</NavigateUrl>
+		<Impressions>1</Impressions>
+	</Ad>
+	<Ad>
+		<ImageUrl>~/IMG/3.jpg</ImageUrl>
+		<NavigateUrl>https://www.google.com/</NavigateUrl>
+		<Impressions>1</Impressions>
+	</Ad>
+</Advertisements>
